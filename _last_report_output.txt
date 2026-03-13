@@ -1,0 +1,456 @@
+﻿[XSD] VALID: 'C:\Users\jkadlec\gisat\src3\geonetwork\CLMS_HRLVLCC_TCD_invalid_demo2.xml' is valid against 'C:\Users\jkadlec\gisat\qc_tool\metadata_schemas\schema_plugins\iso19139\schema.xsd'.
+
+INFO: lxml Schematron backend failed; trying GeoNetwork XSL fallback with SaxonC.
+
+Satisfied rules (21):
+  [OK] [//*[gmd:CI_ResponsibleParty]] /MD_Metadata/contact: -
+  [OK] [//*[gmd:CI_ResponsibleParty]] /MD_Metadata/identificationInfo/MD_DataIdentification/pointOfContact[1]: -
+  [OK] [//*[gmd:CI_ResponsibleParty]] /MD_Metadata/identificationInfo/MD_DataIdentification/pointOfContact[2]: -
+  [OK] [//*[gmd:CI_ResponsibleParty]] /MD_Metadata/identificationInfo/MD_DataIdentification/pointOfContact[3]: -
+  [OK] [//*[gmd:CI_ResponsibleParty]] /MD_Metadata/identificationInfo/MD_DataIdentification/pointOfContact[4]: -
+  [OK] [//gmd:MD_LegalConstraints[gmd:accessConstraints/gmd:MD_RestrictionCode/@codeListValue='otherRestrictions']    |//*[@gco:isoType='gmd:MD_LegalConstraints' and gmd:accessConstraints/gmd:MD_RestrictionCode/@codeListValue='otherRestrictions']] /MD_Metadata/identificationInfo/MD_DataIdentification/resourceConstraints[2]/MD_LegalConstraints: (no message)
+  [OK] [//gmd:MD_LegalConstraints[gmd:useConstraints/gmd:MD_RestrictionCode/@codeListValue='otherRestrictions']    |//*[@gco:isoType='gmd:MD_LegalConstraints' and gmd:accessConstraints/gmd:MD_RestrictionCode/@codeListValue='otherRestrictions']] /MD_Metadata/identificationInfo/MD_DataIdentification/resourceConstraints[3]/MD_LegalConstraints: (no message)
+  [OK] [//gmd:LI_Lineage] /MD_Metadata/dataQualityInfo/DQ_DataQuality/lineage/LI_Lineage: (no message)
+  [OK] [//gmd:LI_Lineage] /MD_Metadata/dataQualityInfo/DQ_DataQuality/lineage/LI_Lineage: (no message)
+  [OK] [//gmd:MD_Distribution] /MD_Metadata/distributionInfo/MD_Distribution: 1
+  [OK] [//gmd:EX_Extent] /MD_Metadata/identificationInfo/MD_DataIdentification/extent/EX_Extent: (no message)
+  [OK] [//gmd:MD_DataIdentification|//*[contains(@gco:isoType, 'MD_DataIdentification')]] /MD_Metadata/identificationInfo/MD_DataIdentification: (no message)
+  [OK] [//gmd:MD_DataIdentification|//*[contains(@gco:isoType, 'MD_DataIdentification')]] /MD_Metadata/identificationInfo/MD_DataIdentification: "environmentimageryBaseMapsEarthCover"
+  [OK] [/*/gmd:language] /MD_Metadata/language: (no message)
+  [OK] [/*/gmd:contact] /MD_Metadata/contact: (no message)
+  [OK] [//gmd:identificationInfo/*/gmd:citation/*/gmd:title] /MD_Metadata/identificationInfo/MD_DataIdentification/citation/CI_Citation/title: (no message)
+  [OK] [//gmd:identificationInfo/*/gmd:citation/*/gmd:date/*/gmd:date] /MD_Metadata/identificationInfo/MD_DataIdentification/citation/CI_Citation/date/CI_Date/date: (no message)
+  [OK] [//gmd:identificationInfo/*/gmd:citation/*/gmd:date/*/gmd:dateType] /MD_Metadata/identificationInfo/MD_DataIdentification/citation/CI_Citation/date/CI_Date/dateType: (no message)
+  [OK] [//gmd:identificationInfo/*/gmd:abstract] /MD_Metadata/identificationInfo/MD_DataIdentification/abstract: (no message)
+  [OK] [//gmd:identificationInfo/*/gmd:language] /MD_Metadata/identificationInfo/MD_DataIdentification/language: (no message)
+  [OK] [//gmd:identificationInfo/*/gmd:citation] /MD_Metadata/identificationInfo/MD_DataIdentification/citation: (no message)
+
+INVALID: 'C:\Users\jkadlec\gisat\src3\geonetwork\CLMS_HRLVLCC_TCD_invalid_demo2.xml' violates rules in 'C:\Users\jkadlec\gisat\qc_tool\metadata_schemas\geonetwork\WEB-INF\data\config\schema_plugins\iso19139\schematron\schematron-rules-iso.xsl' (saxon).
+Failed assertions: 2
+  [FAIL] [//gmd:DQ_Scope] /MD_Metadata/dataQualityInfo/DQ_DataQuality/scope/DQ_Scope: (no message)
+  [FAIL] [//gmd:MD_Metadata/gmd:hierarchyLevel|//*[@gco:isoType='gmd:MD_Metadata']/gmd:hierarchyLevel] /MD_Metadata/hierarchyLevel: (no message)
+
+Schematron validation report:
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<svrl:schematron-output xmlns:svrl="http://purl.oclc.org/dsdl/svrl"
+                        title="ISO rules"
+                        schemaVersion=""><!--
+        á
+        
+        á
+        
+        á
+        -->
+   <svrl:ns-prefix-in-attribute-values uri="http://www.opengis.net/gml/3.2" prefix="gml"/>
+   <svrl:ns-prefix-in-attribute-values uri="http://www.opengis.net/gml" prefix="gml320"/>
+   <svrl:ns-prefix-in-attribute-values uri="http://www.isotc211.org/2005/gmd" prefix="gmd"/>
+   <svrl:ns-prefix-in-attribute-values uri="http://www.isotc211.org/2005/srv" prefix="srv"/>
+   <svrl:ns-prefix-in-attribute-values uri="http://www.isotc211.org/2005/gco" prefix="gco"/>
+   <svrl:ns-prefix-in-attribute-values uri="http://www.fao.org/geonetwork" prefix="geonet"/>
+   <svrl:ns-prefix-in-attribute-values uri="http://www.w3.org/1999/xlink" prefix="xlink"/>
+   <svrl:active-pattern document="file:///C:/Users/jkadlec/gisat/src3/geonetwork/CLMS_HRLVLCC_TCD_invalid_demo2.xml"
+                        name="CharacterString must have content or its parent must have a valid nilReason attribute."/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:fired-rule context="*[gco:CharacterString]"/>
+   <svrl:active-pattern document="file:///C:/Users/jkadlec/gisat/src3/geonetwork/CLMS_HRLVLCC_TCD_invalid_demo2.xml"
+                        name="CRS attributes constraints"/>
+   <svrl:active-pattern document="file:///C:/Users/jkadlec/gisat/src3/geonetwork/CLMS_HRLVLCC_TCD_invalid_demo2.xml"
+                        name="A name is required for contact"/>
+   <svrl:fired-rule context="//*[gmd:CI_ResponsibleParty]"/>
+   <svrl:successful-report ref="#_"
+                           test="$count &gt; 0"
+                           location="/*[local-name()='MD_Metadata']/*[local-name()='contact']">
+      <svrl:text>
+         <report.M8>One or more of individualName, organisationName or positionName found in contact:
+  </report.M8>
+         <gmd:organisationName xmlns:gco="http://www.isotc211.org/2005/gco"
+                               xmlns:geonet="http://www.fao.org/geonetwork"
+                               xmlns:gmd="http://www.isotc211.org/2005/gmd"
+                               xmlns:gmi="http://www.isotc211.org/2005/gmi"
+                               xmlns:gml="http://www.opengis.net/gml/3.2"
+                               xmlns:gmx="http://www.isotc211.org/2005/gmx"
+                               xmlns:gsr="http://www.isotc211.org/2005/gsr"
+                               xmlns:gts="http://www.isotc211.org/2005/gts"
+                               xmlns:srv="http://www.isotc211.org/2005/srv"
+                               xmlns:xlink="http://www.w3.org/1999/xlink"
+                               xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+            <gco:CharacterString>European Environment Agency</gco:CharacterString>
+         </gmd:organisationName>-
+				</svrl:text>
+   </svrl:successful-report>
+   <svrl:fired-rule context="//*[gmd:CI_ResponsibleParty]"/>
+   <svrl:successful-report ref="#_"
+                           test="$count &gt; 0"
+                           location="/*[local-name()='MD_Metadata']/*[local-name()='identificationInfo']/*[local-name()='MD_DataIdentification']/*[local-name()='pointOfContact'][1]">
+      <svrl:text>
+         <report.M8>One or more of individualName, organisationName or positionName found in contact:
+  </report.M8>
+         <gmd:organisationName xmlns:gco="http://www.isotc211.org/2005/gco"
+                               xmlns:geonet="http://www.fao.org/geonetwork"
+                               xmlns:gmd="http://www.isotc211.org/2005/gmd"
+                               xmlns:gmi="http://www.isotc211.org/2005/gmi"
+                               xmlns:gml="http://www.opengis.net/gml/3.2"
+                               xmlns:gmx="http://www.isotc211.org/2005/gmx"
+                               xmlns:gsr="http://www.isotc211.org/2005/gsr"
+                               xmlns:gts="http://www.isotc211.org/2005/gts"
+                               xmlns:srv="http://www.isotc211.org/2005/srv"
+                               xmlns:xlink="http://www.w3.org/1999/xlink"
+                               xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+            <gco:CharacterString>European Environment Agency</gco:CharacterString>
+         </gmd:organisationName>-
+				</svrl:text>
+   </svrl:successful-report>
+   <svrl:fired-rule context="//*[gmd:CI_ResponsibleParty]"/>
+   <svrl:successful-report ref="#_"
+                           test="$count &gt; 0"
+                           location="/*[local-name()='MD_Metadata']/*[local-name()='identificationInfo']/*[local-name()='MD_DataIdentification']/*[local-name()='pointOfContact'][2]">
+      <svrl:text>
+         <report.M8>One or more of individualName, organisationName or positionName found in contact:
+  </report.M8>
+         <gmd:organisationName xmlns:gco="http://www.isotc211.org/2005/gco"
+                               xmlns:geonet="http://www.fao.org/geonetwork"
+                               xmlns:gmd="http://www.isotc211.org/2005/gmd"
+                               xmlns:gmi="http://www.isotc211.org/2005/gmi"
+                               xmlns:gml="http://www.opengis.net/gml/3.2"
+                               xmlns:gmx="http://www.isotc211.org/2005/gmx"
+                               xmlns:gsr="http://www.isotc211.org/2005/gsr"
+                               xmlns:gts="http://www.isotc211.org/2005/gts"
+                               xmlns:srv="http://www.isotc211.org/2005/srv"
+                               xmlns:xlink="http://www.w3.org/1999/xlink"
+                               xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+            <gco:CharacterString>European Environment Agency</gco:CharacterString>
+         </gmd:organisationName>-
+				</svrl:text>
+   </svrl:successful-report>
+   <svrl:fired-rule context="//*[gmd:CI_ResponsibleParty]"/>
+   <svrl:successful-report ref="#_"
+                           test="$count &gt; 0"
+                           location="/*[local-name()='MD_Metadata']/*[local-name()='identificationInfo']/*[local-name()='MD_DataIdentification']/*[local-name()='pointOfContact'][3]">
+      <svrl:text>
+         <report.M8>One or more of individualName, organisationName or positionName found in contact:
+  </report.M8>
+         <gmd:organisationName xmlns:gco="http://www.isotc211.org/2005/gco"
+                               xmlns:geonet="http://www.fao.org/geonetwork"
+                               xmlns:gmd="http://www.isotc211.org/2005/gmd"
+                               xmlns:gmi="http://www.isotc211.org/2005/gmi"
+                               xmlns:gml="http://www.opengis.net/gml/3.2"
+                               xmlns:gmx="http://www.isotc211.org/2005/gmx"
+                               xmlns:gsr="http://www.isotc211.org/2005/gsr"
+                               xmlns:gts="http://www.isotc211.org/2005/gts"
+                               xmlns:srv="http://www.isotc211.org/2005/srv"
+                               xmlns:xlink="http://www.w3.org/1999/xlink"
+                               xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+            <gco:CharacterString>European Environment Agency</gco:CharacterString>
+         </gmd:organisationName>-
+				</svrl:text>
+   </svrl:successful-report>
+   <svrl:fired-rule context="//*[gmd:CI_ResponsibleParty]"/>
+   <svrl:successful-report ref="#_"
+                           test="$count &gt; 0"
+                           location="/*[local-name()='MD_Metadata']/*[local-name()='identificationInfo']/*[local-name()='MD_DataIdentification']/*[local-name()='pointOfContact'][4]">
+      <svrl:text>
+         <report.M8>One or more of individualName, organisationName or positionName found in contact:
+  </report.M8>
+         <gmd:organisationName xmlns:gco="http://www.isotc211.org/2005/gco"
+                               xmlns:geonet="http://www.fao.org/geonetwork"
+                               xmlns:gmd="http://www.isotc211.org/2005/gmd"
+                               xmlns:gmi="http://www.isotc211.org/2005/gmi"
+                               xmlns:gml="http://www.opengis.net/gml/3.2"
+                               xmlns:gmx="http://www.isotc211.org/2005/gmx"
+                               xmlns:gsr="http://www.isotc211.org/2005/gsr"
+                               xmlns:gts="http://www.isotc211.org/2005/gts"
+                               xmlns:srv="http://www.isotc211.org/2005/srv"
+                               xmlns:xlink="http://www.w3.org/1999/xlink"
+                               xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+            <gco:CharacterString>European Union represented by the European Commission - Directorate-General for Defence Industry and Space</gco:CharacterString>
+         </gmd:organisationName>-
+				</svrl:text>
+   </svrl:successful-report>
+   <svrl:active-pattern document="file:///C:/Users/jkadlec/gisat/src3/geonetwork/CLMS_HRLVLCC_TCD_invalid_demo2.xml"
+                        name="OtherConstraints required if otherRestrictions"/>
+   <svrl:fired-rule context="//gmd:MD_LegalConstraints[gmd:accessConstraints/gmd:MD_RestrictionCode/@codeListValue='otherRestrictions']    |//*[@gco:isoType='gmd:MD_LegalConstraints' and gmd:accessConstraints/gmd:MD_RestrictionCode/@codeListValue='otherRestrictions']"/>
+   <svrl:successful-report ref="#_"
+                           test="$access = false()"
+                           location="/*[local-name()='MD_Metadata']/*[local-name()='identificationInfo']/*[local-name()='MD_DataIdentification']/*[local-name()='resourceConstraints'][2]/*[local-name()='MD_LegalConstraints']">
+      <svrl:text>
+         <report.M9>
+            <div>Other restrictions set to:</div>
+         </report.M9>
+      </svrl:text>
+   </svrl:successful-report>
+   <svrl:fired-rule context="//gmd:MD_LegalConstraints[gmd:useConstraints/gmd:MD_RestrictionCode/@codeListValue='otherRestrictions']    |//*[@gco:isoType='gmd:MD_LegalConstraints' and gmd:accessConstraints/gmd:MD_RestrictionCode/@codeListValue='otherRestrictions']"/>
+   <svrl:successful-report ref="#_"
+                           test="$use = false()"
+                           location="/*[local-name()='MD_Metadata']/*[local-name()='identificationInfo']/*[local-name()='MD_DataIdentification']/*[local-name()='resourceConstraints'][3]/*[local-name()='MD_LegalConstraints']">
+      <svrl:text>
+         <report.M9>
+            <div>Other restrictions set to:</div>
+         </report.M9>
+         <gco:CharacterString xmlns:gco="http://www.isotc211.org/2005/gco"
+                              xmlns:geonet="http://www.fao.org/geonetwork"
+                              xmlns:gmd="http://www.isotc211.org/2005/gmd"
+                              xmlns:gmi="http://www.isotc211.org/2005/gmi"
+                              xmlns:gml="http://www.opengis.net/gml/3.2"
+                              xmlns:gmx="http://www.isotc211.org/2005/gmx"
+                              xmlns:gsr="http://www.isotc211.org/2005/gsr"
+                              xmlns:gts="http://www.isotc211.org/2005/gts"
+                              xmlns:srv="http://www.isotc211.org/2005/srv"
+                              xmlns:xlink="http://www.w3.org/1999/xlink"
+                              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">Access to data is based on a principle of full, open and free access as established by the Copernicus data and information policy Regulation (EU) No 1159/2013 of 12 July 2013. This regulation establishes registration and licensing conditions for GMES/Copernicus users.
+
+Free, full and open access to this data set is made on the conditions that:
+
+1. When distributing or communicating Copernicus dedicated data and Copernicus service information to the public, users shall inform the public of the source of that data and information.
+
+2. Users shall make sure not to convey the impression to the public that the user's activities are officially endorsed by the Union.
+
+3. Where that data or information has been adapted or modified, the user shall clearly state this.
+
+4. The data remain the sole property of the European Union. Any information and data produced in the framework of the action shall be the sole property of the European Union. Any communication and publication by the beneficiary shall acknowledge that the data were produced ÔÇťwith funding by the European UnionÔÇŁ.</gco:CharacterString>
+      </svrl:text>
+   </svrl:successful-report>
+   <svrl:active-pattern document="file:///C:/Users/jkadlec/gisat/src3/geonetwork/CLMS_HRLVLCC_TCD_invalid_demo2.xml"
+                        name="Units required for values"/>
+   <svrl:active-pattern document="file:///C:/Users/jkadlec/gisat/src3/geonetwork/CLMS_HRLVLCC_TCD_invalid_demo2.xml"
+                        name="Description required if no sourceExtent"/>
+   <svrl:active-pattern document="file:///C:/Users/jkadlec/gisat/src3/geonetwork/CLMS_HRLVLCC_TCD_invalid_demo2.xml"
+                        name="Content mandatory for dataset or series"/>
+   <svrl:active-pattern document="file:///C:/Users/jkadlec/gisat/src3/geonetwork/CLMS_HRLVLCC_TCD_invalid_demo2.xml"
+                        name="Lineage"/>
+   <svrl:fired-rule context="//gmd:LI_Lineage"/>
+   <svrl:successful-report ref="#_"
+                           test="$emptySource = false()"
+                           location="/*[local-name()='MD_Metadata']/*[local-name()='dataQualityInfo']/*[local-name()='DQ_DataQuality']/*[local-name()='lineage']/*[local-name()='LI_Lineage']">
+      <svrl:text>
+         <report.M14>Source required if no statement or processStep.</report.M14>
+      </svrl:text>
+   </svrl:successful-report>
+   <svrl:successful-report ref="#_"
+                           test="$emptyProcessStep = false()"
+                           location="/*[local-name()='MD_Metadata']/*[local-name()='dataQualityInfo']/*[local-name()='DQ_DataQuality']/*[local-name()='lineage']/*[local-name()='LI_Lineage']">
+      <svrl:text>
+         <report.M15>Process step required if no statement or source.</report.M15>
+      </svrl:text>
+   </svrl:successful-report>
+   <svrl:active-pattern document="file:///C:/Users/jkadlec/gisat/src3/geonetwork/CLMS_HRLVLCC_TCD_invalid_demo2.xml"
+                        name="Dataset must have report or lineage"/>
+   <svrl:active-pattern document="file:///C:/Users/jkadlec/gisat/src3/geonetwork/CLMS_HRLVLCC_TCD_invalid_demo2.xml"
+                        name="LevelDescription needed unless dataset or series"/>
+   <svrl:fired-rule context="//gmd:DQ_Scope"/>
+   <svrl:failed-assert ref="#_"
+                       test="$levelDesc"
+                       location="/*[local-name()='MD_Metadata']/*[local-name()='dataQualityInfo']/*[local-name()='DQ_DataQuality']/*[local-name()='scope']/*[local-name()='DQ_Scope']">
+      <svrl:text>
+         <alert.M17>
+            <div>'levelDescription' is mandatory if 'level' notEqual 'dataset' or 'series'.</div>
+         </alert.M17>
+      </svrl:text>
+   </svrl:failed-assert>
+   <svrl:active-pattern document="file:///C:/Users/jkadlec/gisat/src3/geonetwork/CLMS_HRLVLCC_TCD_invalid_demo2.xml"
+                        name="Units required for density values"/>
+   <svrl:active-pattern document="file:///C:/Users/jkadlec/gisat/src3/geonetwork/CLMS_HRLVLCC_TCD_invalid_demo2.xml"
+                        name="Distribution format required"/>
+   <svrl:fired-rule context="//gmd:MD_Distribution"/>
+   <svrl:successful-report ref="#_"
+                           test="$count"
+                           location="/*[local-name()='MD_Metadata']/*[local-name()='distributionInfo']/*[local-name()='MD_Distribution']">
+      <svrl:text>1<report.M19>distributor format(s) found.</report.M19>
+      </svrl:text>
+   </svrl:successful-report>
+   <svrl:active-pattern document="file:///C:/Users/jkadlec/gisat/src3/geonetwork/CLMS_HRLVLCC_TCD_invalid_demo2.xml"
+                        name="Extent element required"/>
+   <svrl:fired-rule context="//gmd:EX_Extent"/>
+   <svrl:successful-report ref="#_"
+                           test="$count"
+                           location="/*[local-name()='MD_Metadata']/*[local-name()='identificationInfo']/*[local-name()='MD_DataIdentification']/*[local-name()='extent']/*[local-name()='EX_Extent']">
+      <svrl:text>
+         <report.M20>One description, geographicElement,
+    temporalElement, verticalElement found.
+  </report.M20>
+      </svrl:text>
+   </svrl:successful-report>
+   <svrl:active-pattern document="file:///C:/Users/jkadlec/gisat/src3/geonetwork/CLMS_HRLVLCC_TCD_invalid_demo2.xml"
+                        name="Dataset must have extent"/>
+   <svrl:fired-rule context="//gmd:MD_DataIdentification|//*[contains(@gco:isoType, 'MD_DataIdentification')]"/>
+   <svrl:successful-report ref="#_"
+                           test="$extent = false()"
+                           location="/*[local-name()='MD_Metadata']/*[local-name()='identificationInfo']/*[local-name()='MD_DataIdentification']">
+      <svrl:text>
+         <report.M21>Extent defined for dataset.</report.M21>
+      </svrl:text>
+   </svrl:successful-report>
+   <svrl:active-pattern document="file:///C:/Users/jkadlec/gisat/src3/geonetwork/CLMS_HRLVLCC_TCD_invalid_demo2.xml"
+                        name="Dataset or series must have a topic category"/>
+   <svrl:fired-rule context="//gmd:MD_DataIdentification|//*[contains(@gco:isoType, 'MD_DataIdentification')]"/>
+   <svrl:successful-report ref="#_"
+                           test="$topic = false()"
+                           location="/*[local-name()='MD_Metadata']/*[local-name()='identificationInfo']/*[local-name()='MD_DataIdentification']">
+      <svrl:text>
+         <report.M6>Topic category is:</report.M6> "environmentimageryBaseMapsEarthCover"</svrl:text>
+   </svrl:successful-report>
+   <svrl:active-pattern document="file:///C:/Users/jkadlec/gisat/src3/geonetwork/CLMS_HRLVLCC_TCD_invalid_demo2.xml"
+                        name="Either aggregateDataSetName or aggregateDataSetIdentifier&#xA;    must be documented&#xA;  "/>
+   <svrl:active-pattern document="file:///C:/Users/jkadlec/gisat/src3/geonetwork/CLMS_HRLVLCC_TCD_invalid_demo2.xml"
+                        name="Character set indication"/>
+   <svrl:fired-rule context="//gmd:MD_Metadata|//*[@gco:isoType='gmd:MD_Metadata']"/>
+   <svrl:active-pattern document="file:///C:/Users/jkadlec/gisat/src3/geonetwork/CLMS_HRLVLCC_TCD_invalid_demo2.xml"
+                        name="Detail required unless simple term"/>
+   <svrl:active-pattern document="file:///C:/Users/jkadlec/gisat/src3/geonetwork/CLMS_HRLVLCC_TCD_invalid_demo2.xml"
+                        name="Condition"/>
+   <svrl:active-pattern document="file:///C:/Users/jkadlec/gisat/src3/geonetwork/CLMS_HRLVLCC_TCD_invalid_demo2.xml"
+                        name="DomainCode"/>
+   <svrl:active-pattern document="file:///C:/Users/jkadlec/gisat/src3/geonetwork/CLMS_HRLVLCC_TCD_invalid_demo2.xml"
+                        name="ShortName"/>
+   <svrl:active-pattern document="file:///C:/Users/jkadlec/gisat/src3/geonetwork/CLMS_HRLVLCC_TCD_invalid_demo2.xml"
+                        name="Check point description required if available"/>
+   <svrl:active-pattern document="file:///C:/Users/jkadlec/gisat/src3/geonetwork/CLMS_HRLVLCC_TCD_invalid_demo2.xml"
+                        name="HierarchyLevelName must be documented if hierarchyLevel does&#xA;    not contain &#34;dataset&#34;&#xA;  "/>
+   <svrl:fired-rule context="//gmd:MD_Metadata/gmd:hierarchyLevel|//*[@gco:isoType='gmd:MD_Metadata']/gmd:hierarchyLevel"/>
+   <svrl:failed-assert ref="#_"
+                       test="$hl = false()"
+                       location="/*[local-name()='MD_Metadata']/*[local-name()='hierarchyLevel']">
+      <svrl:text>
+         <alert.M61>
+            <div>hierarchyLevelName must be documented if hierarchyLevel does not contain 'dataset'</div>
+         </alert.M61>
+      </svrl:text>
+   </svrl:failed-assert>
+   <svrl:active-pattern document="file:///C:/Users/jkadlec/gisat/src3/geonetwork/CLMS_HRLVLCC_TCD_invalid_demo2.xml"
+                        name="Required Elements"/>
+   <svrl:fired-rule context="/*/gmd:language"/>
+   <svrl:successful-report ref="#_"
+                           test="node() | @gco:nilReason"
+                           location="/*[local-name()='MD_Metadata']/*[local-name()='language']">
+      <svrl:text>
+         <report.requiredLanguage>Language found</report.requiredLanguage>
+         <report.requiredLanguage>Data Identification Language found</report.requiredLanguage>
+      </svrl:text>
+   </svrl:successful-report>
+   <svrl:fired-rule context="/*/gmd:contact"/>
+   <svrl:successful-report ref="#_"
+                           test="node() | @gco:nilReason"
+                           location="/*[local-name()='MD_Metadata']/*[local-name()='contact']">
+      <svrl:text>
+         <report.requiredContact>Contact found</report.requiredContact>
+      </svrl:text>
+   </svrl:successful-report>
+   <svrl:fired-rule context="//gmd:identificationInfo/*/gmd:citation/*/gmd:title"/>
+   <svrl:successful-report ref="#_"
+                           test="$text or $nilReason"
+                           location="/*[local-name()='MD_Metadata']/*[local-name()='identificationInfo']/*[local-name()='MD_DataIdentification']/*[local-name()='citation']/*[local-name()='CI_Citation']/*[local-name()='title']">
+      <svrl:text>
+         <report.requiredTitle>Data Identification Citation Title found</report.requiredTitle>
+      </svrl:text>
+   </svrl:successful-report>
+   <svrl:fired-rule context="//gmd:identificationInfo/*/gmd:citation/*/gmd:date/*/gmd:date"/>
+   <svrl:successful-report ref="#_"
+                           test="$text or $nilReason"
+                           location="/*[local-name()='MD_Metadata']/*[local-name()='identificationInfo']/*[local-name()='MD_DataIdentification']/*[local-name()='citation']/*[local-name()='CI_Citation']/*[local-name()='date']/*[local-name()='CI_Date']/*[local-name()='date']">
+      <svrl:text>
+         <report.requiredDate>Data Identification Citation Date found</report.requiredDate>
+      </svrl:text>
+   </svrl:successful-report>
+   <svrl:fired-rule context="//gmd:identificationInfo/*/gmd:citation/*/gmd:date/*/gmd:dateType"/>
+   <svrl:successful-report ref="#_"
+                           test="$text or $nilReason"
+                           location="/*[local-name()='MD_Metadata']/*[local-name()='identificationInfo']/*[local-name()='MD_DataIdentification']/*[local-name()='citation']/*[local-name()='CI_Citation']/*[local-name()='date']/*[local-name()='CI_Date']/*[local-name()='dateType']">
+      <svrl:text>
+         <report.requiredDateType>Data Identification Citation DateType is found</report.requiredDateType>
+      </svrl:text>
+   </svrl:successful-report>
+   <svrl:fired-rule context="//gmd:identificationInfo/*/gmd:abstract"/>
+   <svrl:successful-report ref="#_"
+                           test="$text or $nilReason"
+                           location="/*[local-name()='MD_Metadata']/*[local-name()='identificationInfo']/*[local-name()='MD_DataIdentification']/*[local-name()='abstract']">
+      <svrl:text>
+         <report.requiredAbstract>Data Identification Abstract found</report.requiredAbstract>
+      </svrl:text>
+   </svrl:successful-report>
+   <svrl:fired-rule context="//gmd:identificationInfo/*/gmd:language"/>
+   <svrl:successful-report ref="#_"
+                           test="node() | @gco:nilReason"
+                           location="/*[local-name()='MD_Metadata']/*[local-name()='identificationInfo']/*[local-name()='MD_DataIdentification']/*[local-name()='language']">
+      <svrl:text>
+         <report.requiredLanguage>Language found</report.requiredLanguage>
+         <report.requiredLanguage>Data Identification Language found</report.requiredLanguage>
+      </svrl:text>
+   </svrl:successful-report>
+   <svrl:active-pattern document="file:///C:/Users/jkadlec/gisat/src3/geonetwork/CLMS_HRLVLCC_TCD_invalid_demo2.xml"
+                        name="Citation"/>
+   <svrl:fired-rule context="//gmd:identificationInfo/*/gmd:citation"/>
+   <svrl:successful-report ref="#_"
+                           test="gmd:CI_Citation | @gco:nilReason"
+                           location="/*[local-name()='MD_Metadata']/*[local-name()='identificationInfo']/*[local-name()='MD_DataIdentification']/*[local-name()='citation']">
+      <svrl:text>
+         <report.requiredCitation>Data Identification Citation found</report.requiredCitation>
+      </svrl:text>
+   </svrl:successful-report>
+</svrl:schematron-output>
+
