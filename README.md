@@ -9,7 +9,23 @@ The package supports automatic profile detection for:
 
 Resources are bundled in the package under `geonetwork_resources`.
 
+## Minimum Prerequisites
+
+- Python 3.11 or newer
+- `pip` (or `uv`)
+- Git (optional, for cloning)
+
+Important:
+
+- `saxonche` (SaxonC) is required in most cases.
+- The validator tries lxml first in `auto` mode, but GeoNetwork Schematron `.sch` files often need the compiled `.xsl` fallback executed by SaxonC.
+- `lxml`-only setups may fail on Schematron parsing/processing for many profiles/rulesets.
+
+**Quick install:** `pip install .`
+
 ## Install
+
+### With uv
 
 From this project directory:
 
@@ -23,12 +39,44 @@ Or install as a package:
 uv pip install .
 ```
 
+### Without uv (pip + venv)
+
+Create and activate a virtual environment:
+
+```bash
+python -m venv .venv
+```
+
+Windows PowerShell:
+
+```bash
+.\.venv\Scripts\Activate.ps1
+```
+
+Linux/macOS:
+
+```bash
+source .venv/bin/activate
+```
+
+Install the package:
+
+```bash
+pip install .
+```
+
 ## CLI Usage
 
 Primary command:
 
 ```bash
 uv run geonetwork-validate --xml .\CLMS_UA_LCUC_valid.xml
+```
+
+Without uv:
+
+```bash
+geonetwork-validate --xml .\CLMS_UA_LCUC_valid.xml
 ```
 
 Common options:
@@ -64,6 +112,12 @@ The legacy script entry still works:
 uv run validate_xml_schematron.py --xml .\CLMS_UA_LCUC_valid.xml
 ```
 
+Without uv:
+
+```bash
+python validate_xml_schematron.py --xml .\CLMS_UA_LCUC_valid.xml
+```
+
 ## Notes
 
 - In `auto` engine mode, the validator tries lxml first when a `.sch` is available.
@@ -78,6 +132,13 @@ Build source and wheel artifacts:
 uv build
 ```
 
+Without uv:
+
+```bash
+python -m pip install --upgrade build
+python -m build
+```
+
 Artifacts are created in `dist/`.
 
 Install from a built wheel (example):
@@ -86,16 +147,34 @@ Install from a built wheel (example):
 uv pip install .\dist\geonetwork-0.1.0-py3-none-any.whl
 ```
 
+Without uv:
+
+```bash
+pip install .\dist\geonetwork-0.1.0-py3-none-any.whl
+```
+
 Install from source distribution (example):
 
 ```bash
 uv pip install .\dist\geonetwork-0.1.0.tar.gz
 ```
 
+Without uv:
+
+```bash
+pip install .\dist\geonetwork-0.1.0.tar.gz
+```
+
 Smoke test after install:
 
 ```bash
 uv run geonetwork-validate --xml .\CLMS_UA_LCUC_valid.xml
+```
+
+Without uv:
+
+```bash
+geonetwork-validate --xml .\CLMS_UA_LCUC_valid.xml
 ```
 
 Version-bump checklist:
