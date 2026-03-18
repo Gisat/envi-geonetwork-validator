@@ -7,7 +7,7 @@ name = "geonetwork"
 version = "0.1.0"
 description = "Validate XML metadata with GeoNetwork Schematron and XSD resources"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.8"
 dependencies = [
     "lxml",
     "saxonche",

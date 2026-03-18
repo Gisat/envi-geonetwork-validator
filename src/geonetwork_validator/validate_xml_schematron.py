@@ -19,6 +19,7 @@ import re
 import sys
 import tempfile
 from pathlib import Path
+from typing import Optional, Set, Tuple, Union
 
 try:
     from lxml import etree
@@ -323,9 +324,9 @@ def _root_namespace(xml_path: Path) -> str:
     return ""
 
 
-def _declared_namespaces(xml_path: Path) -> set[str]:
+def _declared_namespaces(xml_path: Path) -> Set[str]:
     """Collect namespace URIs declared in the XML document."""
-    namespaces: set[str] = set()
+    namespaces: Set[str] = set()
     for _, ns_uri in etree.iterparse(str(xml_path), events=("start-ns",)):
         if ns_uri:
             namespaces.add(ns_uri)
@@ -347,7 +348,7 @@ def _detect_profile(xml_path: Path) -> str:
 
 def _resolve_inputs(
     args: argparse.Namespace, xml_path: Path
-) -> tuple[str, Path | None, Path | None, Path | None]:
+) -> Tuple[str, Optional[Path], Optional[Path], Optional[Path]]:
     """Resolve profile and effective schematron/xsl/xsd paths."""
     profile = _detect_profile(xml_path) if args.profile == "auto" else args.profile
 
@@ -355,7 +356,7 @@ def _resolve_inputs(
     xsl_path = Path(args.xsl) if args.xsl else None
 
     if args.xsd.lower() == "none":
-        xsd_path: Path | None = None
+        xsd_path: Optional[Path] = None
     elif args.xsd.lower() == "auto":
         xsd_path = (
             Path(DEFAULT_ISO19115_3_XSD_PATH)
@@ -377,7 +378,7 @@ def _resolve_inputs(
     return profile, sch_path, xsl_path, xsd_path
 
 
-def _prepare_saxon_xsl(xsl_path: Path, utils_xsl_path: Path) -> tuple[Path, Path | None]:
+def _prepare_saxon_xsl(xsl_path: Path, utils_xsl_path: Path) -> Tuple[Path, Optional[Path]]:
     """Return XSL path to compile, optionally rewriting include href for utils-fn.xsl."""
     xsl_text = xsl_path.read_text(encoding="utf-8")
 
@@ -410,7 +411,7 @@ def validate_with_saxon(
     utils_xsl_path: Path,
     show_report: bool = False,
     lang: str = "eng",
-    rule: str | None = None,
+    rule: Optional[str] = None,
 ) -> bool:
     try:
         saxonche = importlib.import_module("saxonche")
